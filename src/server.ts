@@ -64,7 +64,7 @@ const PORT = process.env.PORT || 5000;
 
 // 1. CORS: Ensure all necessary methods are allowed for file upload
 app.use(cors({
-    origin: 'http://localhost:5173', 
+    origin: 'https://frontend-pe93.onrender.com',
     methods: ['GET', 'POST', 'PUT', 'DELETE'], 
 }));
 app.get('health',async(req:Request,res:Response)=>{
